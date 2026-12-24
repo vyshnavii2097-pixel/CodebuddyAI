@@ -1,0 +1,6 @@
+{
+  "name": "CodeBuddy AI",
+  "description": "Don't just run code. Understand it. Your personal AI coding tutor that explains, detects, corrects, and teaches programming line by line.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
